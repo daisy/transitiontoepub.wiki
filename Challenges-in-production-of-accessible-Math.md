@@ -15,3 +15,14 @@ If this format must be used for pedagogical reasons, an alt text might be a more
 Answer Key illustrations like this are common in Math Learning materials, however, as they are represented as stacked equations, Math Engines will render these as table elements. The larger concern is that there is no Math code solution for answer key illustrations.
 
 As with Stacked Equations, an alt text may be a less confusing solution.
+
+**Interactive Math Elements**;
+
+![Example of an interactive fraction equation, one quarter plus two quarters, with two input fields stacked one above the other with a dividing line between the two fields, so a user can enter the fraction answer](https://i.imgur.com/hwnQtcL.png)
+![Example of an interactive fraction equation, two sixths plus one sixth, there is a drop-down list containing the fraction answer options for a user to select](https://i.imgur.com/uO3jNjd.png)
+
+Interactive math content can be problematic. In the first example above, the input fields are being used to construct a fraction, however, the input fields will remain so and therefore screen readers will not convert them into a fraction, meaning, the answer will still be read as whole numbers inside a text input field - e.g. "text edit 3. text edit 4"
+
+In the second example, placing LaTeX/MathML code inside a container, such as a combobox, can render the math code inactive and so screen readers can read the options as whole numbers instead of fractions. e.g. "36" instead of "fraction 3 over 6".
+
+Math HTML Engines don't always work well insdide containers, so more vigilant unit testing should be carried out or alternative simplified design should be utilized.
