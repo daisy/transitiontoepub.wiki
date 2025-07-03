@@ -1,6 +1,6 @@
 ## Challenges
 
-**Stacked equation formats**;
+**Stacked Equations**;
 
 ![Example of a stacked equation, 6 times 7, with the 6 appearing above the times 7 with the equals line underneath the equation](https://i.imgur.com/7YhVMoe.png)
 
