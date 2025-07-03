@@ -1,6 +1,6 @@
 ## Challenges
 
-**### Stacked Equations**;
+### **Stacked Equations**;
 
 ![Example of a stacked equation, 6 times 7, with the 6 appearing above the times 7 with the equals line underneath the equation](https://i.imgur.com/7YhVMoe.png)
 
@@ -8,7 +8,7 @@ Stacked equation formats are typically tagged as table elements for any Math Eng
 
 If this format must be used for pedagogical reasons, an alt text might be a more appropriate solution.
 
-**### Answer Key Illustrations**;
+### **Answer Key Illustrations**;
 
 ![Example of a stacked equation with answer key illustration, 585 minus 119, with the 585 appearing above the minus 119 with the equals line underneath the equation. The 8 is crossed out and replaced with a 7 and the second 5 is crossed out and replaced with 15](https://i.imgur.com/KoXe7Tw.png)
 
@@ -16,7 +16,7 @@ Answer Key illustrations like this are common in Math Learning materials, howeve
 
 As with Stacked Equations, an alt text may be a less confusing solution.
 
-**### Interactive Math Elements**;
+### **Interactive Math Elements**;
 
 ![Example of an interactive fraction equation, one quarter plus two quarters, with two input fields stacked one above the other with a dividing line between the two fields, so a user can enter the fraction answer](https://i.imgur.com/hwnQtcL.png)
 ![Example of an interactive fraction equation, two sixths plus one sixth, there is a drop-down list containing the fraction answer options for a user to select](https://i.imgur.com/uO3jNjd.png)
@@ -27,7 +27,7 @@ In the second example, placing LaTeX/MathML code inside a container, such as a c
 
 Math HTML Engines don't always work well insdide containers, so more vigilant unit testing should be carried out or alternative simplified design should be utilized.
 
-**### Complex Fraction Equations**;
+### **Complex Fraction Equations**;
 
 ![Example of a complex fraction equation, one third multiplied by two fifths equals one times two over three times five equals two fifteenths](https://i.imgur.com/3rCjp7f.png)
 
