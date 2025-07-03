@@ -26,3 +26,13 @@ Interactive math content can be problematic. In the first example above, the inp
 In the second example, placing LaTeX/MathML code inside a container, such as a combobox, can render the math code inactive and so screen readers can read the options as whole numbers instead of fractions. e.g. "36" instead of "fraction 3 over 6".
 
 Math HTML Engines don't always work well insdide containers, so more vigilant unit testing should be carried out or alternative simplified design should be utilized.
+
+**Complex Fraction Equations**;
+
+![Example of a complex fraction equation, one third multiplied by two fifths equals one times two over three times five equals two fifteenths](https://i.imgur.com/3rCjp7f.png)
+
+Complex fraction equations like this one, tend to generate inconsistent scren reader support depending on the Math engine used, the screen reader used and, in some cases, even the browser used. 
+
+For these types of equations, it is recommended to perform some exploritory testing to ascertain the best engine/screen reader combination works best and design with this crietia.
+
+Math HTML is **not** a one size fits all. You may find that MathML works best for certain equation types, but LaTeX works better for another type. There are limitations however, so in some cases, alternate text descriptions may wind up being a less confusing option for the end user.
