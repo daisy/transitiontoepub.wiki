@@ -1,3 +1,62 @@
+## Born Accessible Production Perspective on Inline Mathematical Expressions
+
+While best practices for accessible mathematics suggest comprehensive MathML markup for all mathematical content, their implementation presents significant practical challenges for publishers, typesetters and production workflows.
+
+The best practices suggest that including simple expressions like "_4 − 1 = 3_" or single Greek letters, should be marked up with MathML. This is challenging with established typesetting practices for print books where inline mathematical expressions are traditionally handled as italic text using standard typography and UTF-8 characters.
+
+### What do we mean by Inline Math
+
+Inline mathematical expressions are formulas that appear within the flow of text, embedded directly in paragraphs rather than displayed as separate mathematical blocks. These expressions are typically constrained to a single line (no fractions) to maintain text flow and readability.
+
+Examples of inline math include:
+
+- Simple arithmetic: "The equation _x + 3 = 7_ has a solution of _x = 4_"
+- Basic algebraic expressions: "When _a = 2_ and _b = 5_, the value of _a² + b_ is _9_"
+- Variables and parameters: "The coefficient _β₁_ represents the slope"
+- Simple inequalities: "We know that _x > 0_ in this context"
+- Units with exponents: "The acceleration was measured at _9.8 m/s²_"
+
+In contrast to math blocks, which are:
+
+- Displayed as separate elements (usually centered)
+- Can span multiple lines
+- May contain complex structures like fractions, matrices, or large operators
+- Are visually distinct from the surrounding text
+
+Inline math expressions are designed to integrate seamlessly with text flow, maintaining consistent line height and spacing while providing mathematical meaning within sentences.
+
+### Visual Rendering Issues
+
+When inline math expressions are converted into MathML, several rendering problems emerge. As MathML elements are rendered as inline-block, they can cause:
+
+- Inconsistent baseline alignment with surrounding text
+- Increased line height that disrupts paragraph spacing
+
+These issues can be resolved, but they require manual intervention for each expression, which is difficult to industrialize.
+
+### Workflow Integration Challenges
+
+Most born accessible publishing workflows begin with print production using professional desktop publishing software (InDesign, QuarkXPress, etc.) where inline mathematical expressions are naturally handled as UTF-8 styled text (typically italic) to maintain consistent typography and avoid layout disruptions.
+
+In this scenario implementing MathML for inline formulas requires additional steps in post-production, including:
+- Identification of all mathematical expressions in the text
+- Manual or semi-automated conversion to MathML markup
+
+#### Automation Possibilities and Limitations
+
+There may be potential semi-automatic solutions to improve workflow. If editorial team consistently use specific character styles for inline mathematical expressions, scripts could potentially:
+
+- Identify text with mathematical styling
+- Convert it to appropriate MathML markup
+
+However, these automated systems have limitations, especially with regard to semantic ambiguity in automatic conversion. In particular with:
+
+- Context-dependent mathematical meaning
+- Distinction between mathematical and non-mathematical uses of symbols
+- Complex expressions requiring structural analysis
+
+In any case at the moment, there are no open source tools available that support this automation.
+
 ## Challenges
 
 ### **Stacked Equations**;
