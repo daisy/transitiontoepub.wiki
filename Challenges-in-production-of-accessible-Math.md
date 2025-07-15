@@ -27,12 +27,14 @@ Inline math expressions are designed to integrate seamlessly with text flow, mai
 
 ### Visual Rendering Issues
 
-When inline math expressions are converted into MathML, several rendering problems emerge. As MathML elements are rendered as inline-block, they can cause:
+When inline math expressions are converted into MathML, several rendering problems emerge. As MathML elements are rendered as inline-block (these are often vector images used for print production, which are exported as MathML for digital export.), they can cause:
 
 - Inconsistent baseline alignment with surrounding text
 - Increased line height that disrupts paragraph spacing
 
 These issues can be resolved, but they require manual intervention for each expression, which is difficult to industrialize.
+
+**Note**: latest versions of InDesign have introduced the ability to generate mathematical formulas in MathML natively within the software. This feature looks promising for inline expressions, but it will take time for it to become professional-grade and widely adopted.
 
 ### Workflow Integration Challenges
 
