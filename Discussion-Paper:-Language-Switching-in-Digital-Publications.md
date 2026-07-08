@@ -149,6 +149,8 @@ Questions raised during the discussions include:
 * 9.3.3. Are there situations where language switching may reduce readability or create confusion?
 * 9.3.4. How should refreshable Braille displays behave when support for a marked language is unavailable or incomplete?
 
+Please provide your comments on the issue: [What is the expected Behaviour of Reading Technologies for language switching?](#97)
+
 ### 9.4. Use of Established Human Narration Practices
 Participants discussed whether professional narration practices used in DAISY audio books and audiobooks may provide useful guidance for language switching behavior in digital publications.
 
@@ -156,6 +158,8 @@ Questions raised during the discussions include:
 * 9.4.1. When human narrators read multilingual content, what factors influence whether they switch language, pronunciation, or accent?
 * 9.4.2. Can established narration practices help determine when language changes should be identified in publication markup?
 * 9.4.3. Are there situations where automated reading technologies should behave differently from human narrators?
+
+Please provide your comments on the issue: [Should Established Human Narration Practices be used for language switching/markup decisions?](#98)
 
 ### 9.5. Automated Handling of Languages by Artificial Intelligence-Based Text-to-Speech
 Participants noted that emerging AI-based text-to-speech technologies are increasingly capable of identifying language changes automatically and adjusting pronunciation without relying solely on explicit language markup.
@@ -166,6 +170,9 @@ Questions raised during the discussions include:
 * 9.5.3. If future text-to-speech systems can reliably identify language changes automatically, would explicit language markup still be necessary for accessibility?
 * 9.5.4. Should future improvements in AI-based text-to-speech influence the level of language markup that publishers apply today?
 Determining When Language Markup Is Needed
+
+Please provide your comments on the issue: [Can automated Handling of Languages by Artificial Intelligence-Based Text-to-Speech reduce the need of language mark-up?](#99)
+
 
 ### 9.6. WCAG Language of Parts
 The discussions frequently referenced WCAG's Language of Parts success criterion. However, participants identified uncertainty around what constitutes a language "part" in practice, particularly in multilingual publications.
@@ -189,7 +196,7 @@ If so, what level of granularity is most useful in practice?
 * 9.7.3. Should poetry, religious texts, quotations, opera titles, or historical works follow different language markup expectations from ordinary prose publications?
 * 9.7.4. In which types of publications does language switching improve accessibility and reading comprehension?
 * 9.7.5. Should a language-learning publication switch pronunciation for every foreign-language word or phrase?
-9.7.6. In fiction and general prose publications, when does language switching improve the reading experience, and when does it become distracting or disruptive?
+* 9.7.6. In fiction and general prose publications, when does language switching improve the reading experience, and when does it become distracting or disruptive?
 
 ### 9.8. Loan Words and Imported Terminology
 Participants generally agreed that commonly adopted loan words may need to be treated differently from clearly foreign-language content. However, determining where that distinction should be drawn remains challenging.
@@ -216,6 +223,8 @@ Questions raised during the discussions include:
 * 9.10.1. How much fine-grained language tagging can realistically be supported within current production processes?
 * 9.10.2. Are there practical limits for large or highly multilingual publications?
 
+Please provide your comments on the issue: [How to make decisions for language mark-up?](#100)
+
 ### 9.11. Authoring Tools and Technology Support
 Participants identified limitations in current authoring tools and language-support technologies.
 
@@ -226,6 +235,8 @@ Questions raised during the discussions include:
 * 9.11.4. How should producers handle languages that are not fully supported by current authoring tools, reading systems, or assistive technologies?
 * 9.11.5. How should production workflows balance technical correctness with practical limitations?
 * 9.11.6. What guidance would be helpful when support for a language is incomplete?
+
+Please provide your comments on the issue: [What is the authoring Tools and Technology Support for language mark-up?](#101)
 
 Participants generally agreed that these questions require broader discussion across the publishing, accessibility, and reading-system communities before formal best practices can be developed.
 
