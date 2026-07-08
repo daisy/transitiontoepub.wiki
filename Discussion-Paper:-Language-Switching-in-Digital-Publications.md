@@ -149,7 +149,7 @@ Questions raised during the discussions include:
 * 9.3.3. Are there situations where language switching may reduce readability or create confusion?
 * 9.3.4. How should refreshable Braille displays behave when support for a marked language is unavailable or incomplete?
 
-Please provide your comments on the issue: [What is the expected Behaviour of Reading Technologies for language switching?](#97)
+Please provide your comments on the issue: [What is the expected Behaviour of Reading Technologies for language switching?](../issues/97)
 
 ### 9.4. Use of Established Human Narration Practices
 Participants discussed whether professional narration practices used in DAISY audio books and audiobooks may provide useful guidance for language switching behavior in digital publications.
@@ -159,7 +159,7 @@ Questions raised during the discussions include:
 * 9.4.2. Can established narration practices help determine when language changes should be identified in publication markup?
 * 9.4.3. Are there situations where automated reading technologies should behave differently from human narrators?
 
-Please provide your comments on the issue: [Should Established Human Narration Practices be used for language switching/markup decisions?](#98)
+Please provide your comments on the issue: [Should Established Human Narration Practices be used for language switching/markup decisions?](../issues/98)
 
 ### 9.5. Automated Handling of Languages by Artificial Intelligence-Based Text-to-Speech
 Participants noted that emerging AI-based text-to-speech technologies are increasingly capable of identifying language changes automatically and adjusting pronunciation without relying solely on explicit language markup.
@@ -171,7 +171,7 @@ Questions raised during the discussions include:
 * 9.5.4. Should future improvements in AI-based text-to-speech influence the level of language markup that publishers apply today?
 Determining When Language Markup Is Needed
 
-Please provide your comments on the issue: [Can automated Handling of Languages by Artificial Intelligence-Based Text-to-Speech reduce the need of language mark-up?](#99)
+Please provide your comments on the issue: [Can automated Handling of Languages by Artificial Intelligence-Based Text-to-Speech reduce the need of language mark-up?](../issues/99)
 
 
 ### 9.6. WCAG Language of Parts
@@ -223,7 +223,7 @@ Questions raised during the discussions include:
 * 9.10.1. How much fine-grained language tagging can realistically be supported within current production processes?
 * 9.10.2. Are there practical limits for large or highly multilingual publications?
 
-Please provide your comments on the issue: [How to make decisions for language mark-up?](#100)
+Please provide your comments on the issue: [How to make decisions for language mark-up?](../issues/100)
 
 ### 9.11. Authoring Tools and Technology Support
 Participants identified limitations in current authoring tools and language-support technologies.
