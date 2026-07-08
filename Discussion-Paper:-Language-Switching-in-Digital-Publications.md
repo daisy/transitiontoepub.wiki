@@ -236,7 +236,7 @@ Questions raised during the discussions include:
 * 9.11.5. How should production workflows balance technical correctness with practical limitations?
 * 9.11.6. What guidance would be helpful when support for a language is incomplete?
 
-Please provide your comments on the issue: [What is the authoring Tools and Technology Support for language mark-up?](#101)
+Please provide your comments on the issue: [What is the authoring Tools and Technology Support for language mark-up?](../issues/101)
 
 Participants generally agreed that these questions require broader discussion across the publishing, accessibility, and reading-system communities before formal best practices can be developed.
 
